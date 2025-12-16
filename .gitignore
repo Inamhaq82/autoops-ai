@@ -1,10 +1,15 @@
-# Python
+# Virtual environment
+.venv/
+
+# Python cache
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
+
+# Environment variables
 .env
-.venv/
+
+# Logs
+*.log
 
 # OS
 .DS_Store

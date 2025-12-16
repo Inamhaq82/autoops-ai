@@ -26,3 +26,17 @@ This project is built incrementally over 6 months.
 
 
 
+\## Configuration
+
+
+
+AutoOps AI uses environment variables loaded via `.env` and validated
+
+at startup using Pydantic.
+
+
+
+All configuration lives in `autoops/core/config.py`.
+
+
+
